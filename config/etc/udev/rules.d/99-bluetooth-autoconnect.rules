@@ -1,0 +1,2 @@
+ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0d8c", ATTR{idProduct}=="000c", RUN+="/usr/bin/systemd-run --no-block /usr/bin/systemctl start bluetooth-autoconnect.service"
+ACTION=="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ENV{PRODUCT}=="d8c/c/100", RUN+="/usr/bin/systemd-run --no-block /usr/bin/systemctl stop bluetooth-autoconnect.service"
