@@ -21,3 +21,12 @@ for f in $(find ./config -type f); do
   scp "$RPI_USER@$RPI_HOST:${f#./config}" "$f"
 done
 ```
+
+## Install dependencies
+
+```
+sudo apt install -y \
+  raspotify \
+  bluetooth \
+  bluez-tools
+```
