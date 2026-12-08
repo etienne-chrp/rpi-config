@@ -10,6 +10,7 @@ spec:
   containers:
   - image: ghcr.io/home-assistant/home-assistant:2026.12.0
     name: home-assistant
+    restartPolicy: Never
     env:
     - name: TZ
       value: Europe/Paris
@@ -28,6 +29,7 @@ spec:
       readOnly: true
   - image: ghcr.io/tydom2mqtt/tydom2mqtt:3.6.0
     name: tydom2mqtt
+    restartPolicy: Never
     env:
     - name: TYDOM_MAC
       valueFrom:
@@ -50,6 +52,7 @@ spec:
           key: value
   - image: docker.io/library/eclipse-mosquitto:2.0.23
     name: mosquitto
+    restartPolicy: Never
     ports:
     - containerPort: 1883
     command:
@@ -77,6 +80,7 @@ spec:
       name: var-mosquitto-logs
   - image: ghcr.io/acmesh-official/acme.sh:3.1.7
     name: acme.sh
+    restartPolicy: Never
     volumeMounts:
     - mountPath: /acme.sh
       name: etc-acme-sh
