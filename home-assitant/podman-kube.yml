@@ -20,9 +20,6 @@ spec:
     volumeMounts:
     - mountPath: /config
       name: etc-home-assistant
-    - mountPath: /run/dbus
-      name: run-dbus
-      readOnly: true
     - mountPath: /ssl
       name: etc-acme-sh
       subPath: home-assistant.maldonadovallejos.casa_ecc
@@ -108,10 +105,6 @@ spec:
       path: /home/rpi/.local/etc/home-assistant
       type: Directory
     name: etc-home-assistant
-  - hostPath:
-      path: /run/dbus
-      type: Directory
-    name: run-dbus
   - hostPath:
       path: /home/rpi/.local/etc/mosquitto/config
       type: Directory
