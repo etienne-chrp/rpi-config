@@ -50,6 +50,7 @@ spec:
     name: mosquitto
     ports:
     - containerPort: 1883
+      hostPort: 1883
     command:
       - /bin/sh
       - -c
