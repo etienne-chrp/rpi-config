@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   terminationGracePeriodSeconds: 60
   containers:
-  - image: ghcr.io/home-assistant/home-assistant:2026.12.0
+  - image: ghcr.io/home-assistant/home-assistant:2026.12.2
     name: home-assistant
     env:
     - name: TZ
@@ -74,7 +74,7 @@ spec:
       name: var-mosquitto-data
     - mountPath: /mosquitto/log
       name: var-mosquitto-logs
-  - image: ghcr.io/acmesh-official/acme.sh:3.1.7
+  - image: ghcr.io/acmesh-official/acme.sh:3.1.8
     name: acme.sh
     volumeMounts:
     - mountPath: /acme.sh
