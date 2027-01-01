@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   terminationGracePeriodSeconds: 60
   containers:
-  - image: ghcr.io/home-assistant/home-assistant:2026.12.2
+  - image: ghcr.io/home-assistant/home-assistant:2026.12.4
     name: home-assistant
     env:
     - name: TZ
